@@ -19,18 +19,11 @@
    --------------------------------------------------------------------- */
 const SITE = {
   brand: "Viking Frenchies",
-  formerName: "Frenchie Luvbugs",
   established: "2021",
-  breeder: "Alexandra Carvalho",
-  breederShort: "Alex",
   phone: "(510) 205-1089",
   phoneLink: "tel:+15102051089",
-  email: "info@frenchieluvbugs.com", // update if you get a Viking Frenchies email
-  location: "Clayton & Oakland, CA · San Francisco Bay Area",
-  instagramCurrent: { handle: "@frenchieluvbugs", url: "https://www.instagram.com/frenchieluvbugs" },
-  instagramNew: { handle: "@vikingfrenchies", url: "https://www.instagram.com/vikingfrenchies" },
-  facebook: "https://www.facebook.com/Frenchie.luvbugs",
-  gooddog: "https://www.gooddog.com/breeders/frenchie-luvbugs-california",
+  location: "Northern California · San Francisco Bay Area",
+  instagram: { handle: "@vikingfrenchies", url: "https://www.instagram.com/vikingfrenchies" },
 };
 
 /* ---------------------------------------------------------------------
@@ -45,7 +38,7 @@ const FORM_CONFIG = {
   provider: "",          // "", "formspree", "web3forms" or "mailto"
   endpoint: "",          // Formspree form URL
   accessKey: "",         // Web3Forms access key
-  mailto: "",            // e.g. "info@frenchieluvbugs.com"
+  mailto: "",            // e.g. "hello@example.com"
 };
 
 /* ---------------------------------------------------------------------
@@ -66,7 +59,7 @@ const PARENTS = {
       monogram: "M",
       tagline: "Proven sire · Exceptional breed representation",
       badges: ["Proven Sire", "Fawn", "35 lbs", "5+ Years"],
-      bio: "Milo is a male French Bulldog over 5 years old. Alexandra carefully selected him as a great representative of his breed and made him part of the program. He is the father of our Milo × Teddy litters, known for his steady, affectionate temperament and classic Frenchie structure.",
+      bio: "Milo is a male French Bulldog over 5 years old. Our family carefully selected him as a great representative of his breed and made him part of the program. He is the father of our Milo × Teddy litters, known for his steady, affectionate temperament and classic Frenchie structure.",
       facts: [
         { label: "Registered name", value: "Milo Cl" },
         { label: "Color", value: "Fawn" },
@@ -113,7 +106,7 @@ const PARENTS = {
       monogram: "V",
       tagline: "To be announced",
       badges: ["Coming Soon"],
-      bio: "We are preparing to introduce the mother of our upcoming Viking Frenchies litter. Like every mother in our program, she will be health and DNA tested and raised right alongside our family in our Clayton home.",
+      bio: "We are preparing to introduce the mother of our upcoming Viking Frenchies litter. Like every mother in our program, she will be health and DNA tested and raised right alongside our family in our Northern California home.",
       facts: [
         { label: "Registered name", value: "To be announced" },
         { label: "Color", value: "To be announced" },
@@ -186,7 +179,7 @@ const PARENTS = {
 const AVAILABLE_PUPPIES = [];
 
 /* ---------------------------------------------------------------------
-   5. PAST LITTERS ARCHIVE (proof of our program, as Frenchie Luvbugs)
+   5. PAST LITTERS ARCHIVE (proof of our program)
    --------------------------------------------------------------------- */
 const PAST_LITTERS = [
   {
@@ -231,9 +224,9 @@ const PAST_LITTERS = [
   {
     id: "2022",
     label: "2022",
-    title: "2022 Frenchie Luvbugs Litters",
+    title: "2022 Litters",
     parents: "Frankie × Milo & early litters",
-    note: "Puppies from our early Frenchie Luvbugs litters, all lovingly placed.",
+    note: "Puppies from our early litters, all lovingly placed.",
     puppies: [
       { name: "Oscar", gender: "Male", color: "Blue Fawn" },
       { name: "Charlie", gender: "Female", color: "Cream" },
@@ -256,34 +249,34 @@ const PAST_LITTERS = [
 ];
 
 /* ---------------------------------------------------------------------
-   6. HAPPY FAMILIES (real reviews from Frenchie Luvbugs families)
+   6. HAPPY FAMILIES (real reviews from our families)
    --------------------------------------------------------------------- */
 const TESTIMONIALS = [
   {
     quote: "Our veterinarian made a point of telling us that our pup has the healthiest airway for a French Bulldog that she’s seen in 10 years of practice!",
-    detail: "Alex also relieved much of the stress surrounding transportation by personally flying cross-country with our puppy and meeting us at our local airport.",
-    name: "Jarrod & Perrin C.",
+    detail: "[The breeder] also relieved much of the stress surrounding transportation by personally flying cross-country with our puppy and meeting us at our local airport.",
+    name: "Massachusetts Family (Penouche)",
     location: "Massachusetts",
     puppy: "Penouche",
   },
   {
     quote: "We received photos of the litter every day and were able to watch each puppy transform into their own unique character.",
     detail: "When we brought her home, the breeder gifted us a lovely basket of toys, blankets with the litter’s scent, puppy pads, and a bag of the current food she was eating.",
-    name: "Danae & John J.",
+    name: "California Family (Rue)",
     location: "California",
     puppy: "Rue",
   },
   {
     quote: "Was very responsive and very helpful and professional. Above and beyond and gave us even a goodies bag. We highly recommend this breeder.",
     detail: "",
-    name: "Christopher H.",
+    name: "Verified GoodDog Buyer (Pearl)",
     location: "GoodDog review · April 2026",
     puppy: "Pearl",
   },
   {
     quote: "I could tell how much she loves her pups. She wanted to make sure she found the perfect furever home, and I knew that Jack was my furever pup.",
     detail: "We picked up Jack with an amazing gift basket that included sibling, litter and mama scented toys and blankets. Jack came home and made the transition easily.",
-    name: "Suzanne H.",
+    name: "California Family (Jack)",
     location: "California",
     puppy: "Jack",
   },

@@ -190,7 +190,7 @@
           <ul class="waitlist-perks">
             <li>First access to litter announcements and photos</li>
             <li>Priority in our application and screening process</li>
-            <li>Personal updates from Alexandra</li>
+            <li>Personal updates from our family</li>
           </ul>
         </div>
         <div class="waitlist-form-wrap">
@@ -303,7 +303,7 @@
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
           </div>
           <h4>Thank you${first ? ", " + first : ""}!</h4>
-          <p>${delivered ? "You’re on the Viking Frenchies VIP waitlist. Alexandra will be in touch as soon as our upcoming litter is announced." : "Your waitlist details are ready. To make sure Alexandra receives them, please call or text <a href=\"" + phoneLink + "\">" + esc(phone) + "</a> or message us on Instagram."}</p>
+          <p>${delivered ? "You’re on the Viking Frenchies VIP waitlist. Our family will be in touch as soon as our upcoming litter is announced." : "Your waitlist details are ready. To make sure our family receives them, please call or text <a href=\"" + phoneLink + "\">" + esc(phone) + "</a> or message us on Instagram."}</p>
         </div>`;
       const s = $(".form-success", host);
       if (s) s.focus();

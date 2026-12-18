@@ -1,6 +1,6 @@
 # Viking Frenchies — Website
 
-A fast, mobile-friendly static website for **Viking Frenchies** (formerly Frenchie Luvbugs, est. 2021), a Northern California AKC French Bulldog program. No build step — just plain HTML, CSS and JavaScript.
+A fast, mobile-friendly static website for **Viking Frenchies** (est. 2021), a Northern California AKC French Bulldog program. No build step — just plain HTML, CSS and JavaScript.
 
 ## Files
 
@@ -59,7 +59,7 @@ const FORM_CONFIG = {
   provider: "formspree",                      // or "web3forms" or "mailto"
   endpoint: "https://formspree.io/f/XXXXXXX", // Formspree
   accessKey: "",                              // Web3Forms access key
-  mailto: "",                                 // e.g. "info@frenchieluvbugs.com"
+  mailto: "",                                 // e.g. "hello@example.com"
 };
 ```
 
